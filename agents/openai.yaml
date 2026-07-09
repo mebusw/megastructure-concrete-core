@@ -1,0 +1,4 @@
+interface:
+  display_name: "Megastructure Concrete Core"
+  short_description: "生成巨构砼核风格图片与20秒视频"
+  default_prompt: "Use $megastructure-concrete-core to generate a 5-image vertical concrete-core megastructure set from my theme, then package it into the fixed 20s BGM video."
